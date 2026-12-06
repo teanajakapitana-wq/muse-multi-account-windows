@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="banner-muse.png" width="100%" alt="Muse Banner">
+<img src="assets/banner-muse.png" width="100%" alt="Muse Banner">
 
 # MUSE
 ### Multi Account Social Media Manager
