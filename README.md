@@ -1,5 +1,19 @@
 <div align="center">
 
+<img src="muse-social-preview.jpg" width="100%" alt="Muse Banner">
+
+# MUSE
+### Multi Account Social Media Manager
+
+**Manage multiple social media accounts in one place.**
+
+</div>
+
+---
+
+
+<div align="center">
+
 # Muse Multi-Account — Windows
 
 **Banyak akun Muse. Satu aplikasi Windows.**
